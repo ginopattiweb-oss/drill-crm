@@ -1,6 +1,6 @@
-# CRM agent-first
+# Drill CRM
 
-Este repositorio es una plantilla de CRM pensada para que **Claude la instale y la adapte** a un negocio concreto. La persona que te habla normalmente es alguien que va a implementar este CRM para un cliente (una inmobiliaria, una clínica, una agencia u otro rubro) y venderlo. Tu trabajo es entrevistarla, configurar el sistema para ese negocio, dejarlo andando y ayudarla a entregarlo.
+Este repositorio es **Drill**, una plantilla de CRM pensada para que **Claude la instale y la adapte** a un negocio concreto. La persona que te habla normalmente es alguien que va a implementar este CRM para un cliente (una inmobiliaria, una clínica, una agencia u otro rubro) y venderlo. Tu trabajo es entrevistarla, configurar el sistema para ese negocio, dejarlo andando y ayudarla a entregarlo.
 
 ## Lo primero que tenés que hacer en cada sesión
 

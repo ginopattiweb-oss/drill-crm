@@ -1,6 +1,6 @@
-# CRM agent-first
+# Drill CRM
 
-Un CRM premium que **Claude instala y adapta por vos** a cualquier negocio: inmobiliarias, clínicas, agencias o el rubro que necesites. Lo clonás, le decís a Claude "instalá este repositorio", respondés unas preguntas sobre el negocio y en minutos tenés un sistema propio, con la marca, el vocabulario y el proceso de venta de tu cliente, listo para mostrar y vender.
+**Drill** es un CRM premium que **Claude instala y adapta por vos** a cualquier negocio: inmobiliarias, clínicas, agencias o el rubro que necesites. Lo clonás, le decís a Claude "instalá este repositorio", respondés unas preguntas sobre el negocio y en minutos tenés un sistema propio, con la marca, el vocabulario y el proceso de venta de tu cliente, listo para mostrar y vender.
 
 ## Qué trae
 
@@ -20,7 +20,7 @@ Un CRM premium que **Claude instala y adapta por vos** a cualquier negocio: inmo
 Necesitás [Claude Code](https://claude.com/claude-code), Node.js 20 o más nuevo y una cuenta gratuita en [Neon](https://neon.tech).
 
 ```bash
-git clone <url-de-este-repo> crm-mi-cliente
+git clone https://github.com/ginopattiweb-oss/drill-crm.git crm-mi-cliente
 cd crm-mi-cliente
 claude
 ```

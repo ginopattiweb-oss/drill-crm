@@ -4,7 +4,7 @@ const preset: Preset = {
   config: {
     rubro: "clinica",
     marca: {
-      nombreSistema: "Lumen OS",
+      nombreSistema: "Drill",
       negocio: "Clínica Lumen",
       descripcion: "Consultorio de odontología estética y tratamientos de ortodoncia",
     },

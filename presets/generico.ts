@@ -4,7 +4,7 @@ const preset: Preset = {
   config: {
     rubro: "generico",
     marca: {
-      nombreSistema: "Núcleo OS",
+      nombreSistema: "Drill",
       negocio: "Mi Negocio",
       descripcion: "Empresa de servicios profesionales",
     },

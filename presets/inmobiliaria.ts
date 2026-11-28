@@ -6,7 +6,7 @@ const preset: Preset = {
   config: {
     rubro: "inmobiliaria",
     marca: {
-      nombreSistema: "Casa Norte OS",
+      nombreSistema: "Drill",
       negocio: "Casa Norte Propiedades",
       descripcion: "Inmobiliaria de venta y alquiler de propiedades residenciales",
     },

@@ -18,7 +18,7 @@ Con lo que contó la persona (y tu conocimiento del rubro), definí:
 
 ## 2. Escribí `presets/<rubro>.ts`
 - `rubro` en minúsculas, sin tildes ni espacios (`gimnasio`, `estudio-contable` no: usá `estudioContable`). El nombre del archivo tiene que coincidir.
-- `marca`: un nombre de sistema corto y creíble para el rubro (por ejemplo "Pulso OS"). Sin marcas reales de terceros.
+- `marca`: `nombreSistema: "Drill"` (el nombre del producto); `negocio` con un nombre de ejemplo creíble para el rubro. Sin marcas reales de terceros.
 - `semilla.catalogo`: 3 o 4 productos o servicios con precios realistas para la moneda configurada.
 - `semilla.equipo`: 4 personas (2 de cierre, 1 de prospección, 1 de seguimiento) con nombres del país del negocio.
 - `semilla.nombres`: 30 nombres de personas (o de empresas si el negocio es B2B).

@@ -5,7 +5,7 @@ Todo lo que cambia de un negocio a otro está en `crm.config.ts`. El contrato co
 | Propiedad | Qué define | Ejemplo |
 | --- | --- | --- |
 | `rubro` | Preset de origen; la semilla usa `presets/<rubro>.ts` | `"clinica"` |
-| `marca.nombreSistema` | Nombre que se ve en la barra y el login | `"Lumen OS"` |
+| `marca.nombreSistema` | Nombre que se ve en la barra y el login (por defecto "Drill") | `"Drill"` |
 | `marca.negocio` | Nombre del negocio, se usa en saludos | `"Clínica Lumen"` |
 | `marca.descripcion` | Una línea sobre qué vende | |
 | `region.locale` | Formato de números y fechas | `"es-AR"` |

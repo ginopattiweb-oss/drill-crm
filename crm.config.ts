@@ -13,7 +13,7 @@ export const PRESET_ORIGEN = "generico";
 export default definirConfig({
   rubro: "generico",
   marca: {
-    nombreSistema: "Núcleo OS",
+    nombreSistema: "Drill",
     negocio: "Mi Negocio",
     descripcion: "Empresa de servicios profesionales"
   },

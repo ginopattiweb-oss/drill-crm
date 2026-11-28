@@ -40,7 +40,7 @@ Apenas sepas el rubro, leé `presets/<rubro>.ts` para usar sus valores como prop
 4. **Estados del cliente** después de la venta y qué mide la barra de progreso ("Avance del tratamiento", "Avance de la obra").
 
 ### Ronda 4: marca y alcance
-1. **Nombre del sistema** que va a ver el cliente (por defecto, "<Negocio> OS" o el del preset).
+1. **Nombre del sistema** que va a ver el cliente. Por defecto es **Drill**; se puede dejar así o usar el nombre que quiera el cliente (por ejemplo "Lumen OS" para una clínica Lumen).
 2. **Módulos que no necesitan** (Agenda, Clientes, Finanzas, Equipo, Catálogo, Base). Por defecto, ninguno oculto.
 3. **Datos de ejemplo o base vacía.** Recomendá datos de ejemplo para probar y mostrar el CRM; se pueden borrar antes de entregarlo.
 4. **Email del administrador** (el primer usuario). La contraseña la escribe la persona directamente en `.env.local`, o la generás vos y se la mostrás una sola vez.
