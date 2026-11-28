@@ -1,6 +1,6 @@
 # Drill CRM
 
-**Drill** es un CRM premium que **Claude instala y adapta por vos** a cualquier negocio: inmobiliarias, clínicas, agencias o el rubro que necesites. Lo clonás, le decís a Claude "instalá este repositorio", respondés unas preguntas sobre el negocio y en minutos tenés un sistema propio, con la marca, el vocabulario y el proceso de venta de tu cliente, listo para mostrar y vender.
+**Drill** es un CRM premium que **tu agente de IA instala y adapta por vos** a cualquier negocio: inmobiliarias, clínicas, agencias o el rubro que necesites. Lo clonás, le decís a tu agente (Claude Code, Codex, Cursor o el que uses) "instalá este repositorio", respondés unas preguntas sobre el negocio y en minutos tenés un sistema propio, con la marca, el vocabulario y el proceso de venta de tu cliente, listo para mostrar y vender.
 
 ## Qué trae
 
@@ -46,9 +46,9 @@ Más adelante podés pedirle cosas como:
 | `agencia` | Prospectos, Reuniones, Cuentas, Servicios, Contratos, Facturas |
 | `generico` | Leads, Reuniones, Clientes, Productos, Ventas, Cuotas |
 
-Para cualquier otro rubro, Claude crea un preset nuevo durante la instalación.
+Para cualquier otro rubro, el agente crea un preset nuevo durante la instalación.
 
-## Instalación manual (sin Claude)
+## Instalación manual (sin agente)
 
 ```bash
 npm install
