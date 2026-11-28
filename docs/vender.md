@@ -3,8 +3,8 @@
 Esta guía es para quien implementa el CRM para un cliente.
 
 ## Antes de la reunión
-1. Instalalo con el rubro del cliente y su nombre (skill `instalar`). Con datos de ejemplo se ve vivo desde el primer minuto.
-2. Si podés, usá los colores de su marca (skill `personalizar`, sección Colores).
+1. Instalalo con el rubro del cliente y su nombre (`guias/instalar.md`). Con datos de ejemplo se ve vivo desde el primer minuto.
+2. Si podés, usá los colores de su marca (`guias/personalizar.md`, sección Colores).
 3. Practicá el recorrido de demo de abajo dos o tres veces.
 
 ## Recorrido de demo (5 minutos)
@@ -21,7 +21,7 @@ Esta guía es para quien implementa el CRM para un cliente.
 - **Agente de IA** (próximamente): atención por WhatsApp que agenda y registra en el mismo CRM.
 
 ## Entrega
-Seguí la skill `publicar`: base de producción limpia, un usuario por persona, deploy en Vercel, checklist de entrega y mensaje para el cliente.
+Seguí `guias/publicar.md`: base de producción limpia, un usuario por persona, deploy en Vercel, checklist de entrega y mensaje para el cliente.
 
 ## Costos de infraestructura para el cliente
 - Neon: plan gratuito para empezar; plan pago si crece mucho.

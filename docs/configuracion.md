@@ -51,4 +51,4 @@ Se guardan en la columna `extra` (jsonb) de cada tabla: agregar o quitar uno no 
 
 ## `CONFIGURADO`
 
-`export const CONFIGURADO = false` le indica a Claude que el CRM todavía no fue adaptado a un negocio y que tiene que empezar la instalación guiada. La skill `instalar` lo pasa a `true` al terminar.
+`export const CONFIGURADO = false` le indica al agente que el CRM todavía no fue adaptado a un negocio y que tiene que empezar la instalación guiada. La guía `guias/instalar.md` lo pasa a `true` al terminar.

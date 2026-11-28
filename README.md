@@ -17,19 +17,17 @@
 
 ## Cómo se usa
 
-Necesitás [Claude Code](https://claude.com/claude-code), Node.js 20 o más nuevo y una cuenta gratuita en [Neon](https://neon.tech).
+Funciona con cualquier agente de código: Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot u otro. Necesitás Node.js 20 o más nuevo (si no lo tenés, el agente te guía) y una cuenta gratuita en [Neon](https://neon.tech).
 
-```bash
-git clone https://github.com/ginopattiweb-oss/drill-crm.git crm-mi-cliente
-cd crm-mi-cliente
-claude
-```
+Abrí tu agente en una carpeta vacía y pegale esto:
 
-Y escribí:
+> Cloná https://github.com/ginopattiweb-oss/drill-crm.git en una carpeta nueva, leé su AGENTS.md y seguí la instalación guiada.
 
-> Instalá este repositorio
+El agente clona el repositorio, te pregunta para qué tipo de negocio es, cómo llaman a sus clientes, qué etapas tiene su venta, qué datos necesitan guardar, cómo cobran y cómo se llama el negocio. Después conecta la base de datos, configura todo, carga datos de ejemplo del rubro y te deja el CRM corriendo en http://localhost:3000.
 
-Claude te va a preguntar para qué tipo de negocio es, cómo llaman a sus clientes, qué etapas tiene su venta, qué datos necesitan guardar, cómo cobran y cómo se llama el negocio. Después conecta la base de datos, configura todo, carga datos de ejemplo del rubro y te deja el CRM corriendo en http://localhost:3000.
+Si tu agente trabaja en un entorno aislado (por ejemplo, el sandbox de Codex), te va a pedir permiso para usar internet: aprobalo, porque la instalación necesita descargar dependencias y conectarse a Neon.
+
+Si ya clonaste el repositorio, abrí el agente dentro de la carpeta y escribí: **"Instalá este repositorio"**.
 
 Más adelante podés pedirle cosas como:
 
@@ -62,7 +60,8 @@ npm run dev
 
 ## Documentación
 
-- [`CLAUDE.md`](CLAUDE.md): instrucciones para Claude (y para quien quiera entender cómo trabaja).
+- [`AGENTS.md`](AGENTS.md): instrucciones para cualquier agente (y para quien quiera entender cómo trabaja).
+- [`guias/`](guias): instalar, personalizar, nuevo rubro y publicar, paso a paso.
 - [`docs/configuracion.md`](docs/configuracion.md): todo lo que se puede configurar por negocio.
 - [`docs/neon.md`](docs/neon.md): cómo crear y conectar la base de datos.
 - [`docs/arquitectura.md`](docs/arquitectura.md): cómo está construido.
